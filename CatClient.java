@@ -1,7 +1,8 @@
 
+
+
 import java.rmi.*;
 import java.rmi.registry.*;
-
 public class CatClient {
     public static void main(String[] args) {
         if (args.length != 1) {
